@@ -1,0 +1,14 @@
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.GeneratedMSBuildEditorConfig.editorconfig
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.AssemblyInfoInputs.cache
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.AssemblyInfo.cs
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.csproj.CoreCompileInputs.cache
+E:\cs\OOP\SportsManager\bin\Debug\net10.0\SportsManager.exe
+E:\cs\OOP\SportsManager\bin\Debug\net10.0\SportsManager.deps.json
+E:\cs\OOP\SportsManager\bin\Debug\net10.0\SportsManager.runtimeconfig.json
+E:\cs\OOP\SportsManager\bin\Debug\net10.0\SportsManager.dll
+E:\cs\OOP\SportsManager\bin\Debug\net10.0\SportsManager.pdb
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.dll
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\refint\SportsManager.dll
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.pdb
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\SportsManager.genruntimeconfig.cache
+E:\cs\OOP\SportsManager\obj\Debug\net10.0\ref\SportsManager.dll
